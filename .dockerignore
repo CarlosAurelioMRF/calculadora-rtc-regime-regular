@@ -1,0 +1,7 @@
+# Copiar para a raiz do fork como ".dockerignore".
+.git
+.github
+target
+calculadora
+docs
+*.md
